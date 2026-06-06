@@ -1,0 +1,16 @@
+# Environments
+.venv/
+backend/venv/
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+__pycache__/
+
+# Heavy ML Models & Data (Add these so GitHub doesn't block your push)
+*.h5
+*.pkl
+backend/data/
+
+# Environment Variables
+.env

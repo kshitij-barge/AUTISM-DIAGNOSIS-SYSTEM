@@ -1,0 +1,9 @@
+/* Add this to the very bottom of App.css */
+.result-box h2, .result-box p {
+  color: black; /* Force text to be black so we can read it */
+}
+
+/* Let's also make the main title readable on dark backgrounds */
+h1 {
+  color: #646cff; /* Change dark blue to bright purple/blue */
+}
